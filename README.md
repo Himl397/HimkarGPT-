@@ -1,0 +1,2 @@
+# HimkarGPT-
+HimkarIntellectuallySmart-Perfect.Ai
